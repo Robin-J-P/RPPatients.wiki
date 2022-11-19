@@ -1,3 +1,3 @@
-It is a website which connects doctors, patients, and services like ambulance providers.
-The patient can choose a date and doctor to consult, the system will automatically generate an appointment time based on the doctor's schedule. The patient can also view his current and past appointments and book ambulance service.
+It is a website which connects doctors, patients.
+The patient can choose a date and doctor to consult, the system will automatically generate an appointment time based on the doctor's schedule. The patient can also view his current and past appointments.
 On the other hand, the doctor can accept/reject the appointment, view all his current and past appointments and upload detailed prescriptions for the patient.
